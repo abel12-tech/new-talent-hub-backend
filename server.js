@@ -45,7 +45,7 @@ const swaggerOptions = {
       version: "1.0.0",
       description: "API documentation for TalentHub",
     },
-    servers: [{ url: "http://localhost:5000" }],
+    servers: [{ url: "https://api-for-talenthub.onrender.com/" }],
   },
   apis: ["./docs/*.js"], // all swagger files in docs/
 };
@@ -71,11 +71,6 @@ app.get("/", (req, res) => {
     },
     documentation: "/api-docs",
   });
-});
-
-// Health check
-app.get("/api/health", (req, res) => {
-  res.json({ message: "TalentHub API is running!" });
 });
 
 // Error handling middleware
